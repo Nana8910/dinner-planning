@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T05:58:27.045Z",
+  "updatedAt": "2026-12-04T12:13:43.871Z",
   "source": "tsuklio",
   "weeks": [
     {
@@ -583,71 +583,6 @@
           "name": "切干大根の韓国風サラダ",
           "category": "side",
           "freezable": true,
-          "plan": "5食"
-        }
-      ]
-    },
-    {
-      "id": "20261026",
-      "label": "10/26〜11/1",
-      "recommend": "鶏肉のカレーチーズ焼き",
-      "dishes": [
-        {
-          "name": "鶏肉のカレーチーズ焼き",
-          "category": "main",
-          "freezable": true
-        },
-        {
-          "name": "豚肉とピーマンの胡麻だれ炒め",
-          "category": "main",
-          "freezable": true
-        },
-        {
-          "name": "鶏もも肉のかつ節衣揚げ",
-          "category": "main",
-          "freezable": true
-        },
-        {
-          "name": "豚とチンゲン菜の塩あん炒め",
-          "category": "main",
-          "freezable": true,
-          "plan": "5食"
-        },
-        {
-          "name": "五目つくねの出汁あんかけ",
-          "category": "main",
-          "freezable": true,
-          "plan": "5食"
-        },
-        {
-          "name": "大根の比叡湯葉あん",
-          "category": "side",
-          "freezable": true
-        },
-        {
-          "name": "ブロッコリーと卵のデリ風サラダ",
-          "category": "side",
-          "freezable": false
-        },
-        {
-          "name": "揚げなすのさっぱりだし酢醤油",
-          "category": "side",
-          "freezable": true
-        },
-        {
-          "name": "蒸し鶏の中華風ナムル",
-          "category": "side",
-          "freezable": true
-        },
-        {
-          "name": "豆腐と海老の中華炒め",
-          "category": "side",
-          "freezable": false
-        },
-        {
-          "name": "イカとポテトの葱塩バター焼き",
-          "category": "side",
-          "freezable": false,
           "plan": "5食"
         }
       ]
