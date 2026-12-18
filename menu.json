@@ -1,7 +1,267 @@
 {
-  "updatedAt": "2026-12-11T12:58:11.091Z",
+  "updatedAt": "2026-12-18T03:22:34.552Z",
   "source": "tsuklio",
   "weeks": [
+    {
+      "id": "20270125",
+      "label": "1/25〜1/31",
+      "recommend": "バターカレーチキン",
+      "dishes": [
+        {
+          "name": "バターカレーチキン",
+          "category": "main",
+          "freezable": true
+        },
+        {
+          "name": "本格ビーフシチュー（野菜別添）",
+          "category": "main",
+          "freezable": true
+        },
+        {
+          "name": "揚げ鶏の和風野菜あんかけ",
+          "category": "main",
+          "freezable": true
+        },
+        {
+          "name": "なすと豚肉のみそ炒め",
+          "category": "main",
+          "freezable": true,
+          "plan": "5食"
+        },
+        {
+          "name": "とり肉と里芋の中華煮",
+          "category": "main",
+          "freezable": false,
+          "plan": "5食"
+        },
+        {
+          "name": "かぼちゃとさつまいものデリ風サラダ",
+          "category": "side",
+          "freezable": false
+        },
+        {
+          "name": "五目豆",
+          "category": "side",
+          "freezable": true
+        },
+        {
+          "name": "厚揚げの南蛮漬け",
+          "category": "side",
+          "freezable": true
+        },
+        {
+          "name": "いかとブロッコリーの塩昆布あえ",
+          "category": "side",
+          "freezable": true
+        },
+        {
+          "name": "ふーイリチー",
+          "category": "side",
+          "freezable": true
+        },
+        {
+          "name": "きのことベーコンのニンニク醤油炒め",
+          "category": "side",
+          "freezable": true,
+          "plan": "5食"
+        }
+      ]
+    },
+    {
+      "id": "20270118",
+      "label": "1/18〜1/24",
+      "recommend": "鮭のちゃんちゃん焼き",
+      "dishes": [
+        {
+          "name": "鮭のちゃんちゃん焼き",
+          "category": "main",
+          "freezable": true
+        },
+        {
+          "name": "牛肉と厚揚げのコチュジャン煮",
+          "category": "main",
+          "freezable": true
+        },
+        {
+          "name": "ぷりぷりっ！のエビカツ",
+          "category": "main",
+          "freezable": true
+        },
+        {
+          "name": "7品目の野菜塩麹いため",
+          "category": "main",
+          "freezable": true,
+          "plan": "5食"
+        },
+        {
+          "name": "ごはんにぴったり！豚こまのルーローハン風",
+          "category": "main",
+          "freezable": true,
+          "plan": "5食"
+        },
+        {
+          "name": "大根の比叡湯葉あん",
+          "category": "side",
+          "freezable": true
+        },
+        {
+          "name": "定番の五目白和え",
+          "category": "side",
+          "freezable": true
+        },
+        {
+          "name": "海鮮のグレインズサラダ",
+          "category": "side",
+          "freezable": true
+        },
+        {
+          "name": "里芋の和風ポテトサラダ",
+          "category": "side",
+          "freezable": false
+        },
+        {
+          "name": "つみれとカブのぽかぽか煮",
+          "category": "side",
+          "freezable": true
+        },
+        {
+          "name": "切干大根の韓国風サラダ",
+          "category": "side",
+          "freezable": true,
+          "plan": "5食"
+        }
+      ]
+    },
+    {
+      "id": "20270111",
+      "label": "1/11〜1/17",
+      "recommend": "トマトソース仕立てのハンバーグ",
+      "dishes": [
+        {
+          "name": "トマトソース仕立てのハンバーグ",
+          "category": "main",
+          "freezable": true
+        },
+        {
+          "name": "牛バラ大根",
+          "category": "main",
+          "freezable": true
+        },
+        {
+          "name": "チキンカツの和風おろし",
+          "category": "main",
+          "freezable": true
+        },
+        {
+          "name": "鶏肉のマーマレード焼き",
+          "category": "main",
+          "freezable": true,
+          "plan": "5食"
+        },
+        {
+          "name": "豚肉とイカのXO醤炒め",
+          "category": "main",
+          "freezable": true,
+          "plan": "5食"
+        },
+        {
+          "name": "ブロッコリーと卵のデリ風サラダ",
+          "category": "side",
+          "freezable": false
+        },
+        {
+          "name": "しょうが香るホットなサラダ",
+          "category": "side",
+          "freezable": false
+        },
+        {
+          "name": "小松菜とごぼうの胡麻和え",
+          "category": "side",
+          "freezable": false
+        },
+        {
+          "name": "蒸し鶏とオクラの和風ナムル",
+          "category": "side",
+          "freezable": true
+        },
+        {
+          "name": "さつま揚げと糸こんにゃくの甘辛炒め",
+          "category": "side",
+          "freezable": false
+        },
+        {
+          "name": "豚バラ肉と野菜のカレー風味炒め",
+          "category": "side",
+          "freezable": true,
+          "plan": "5食"
+        }
+      ]
+    },
+    {
+      "id": "20270104",
+      "label": "1/4〜1/10",
+      "recommend": "さばの味噌煮",
+      "dishes": [
+        {
+          "name": "さばの味噌煮",
+          "category": "main",
+          "freezable": true
+        },
+        {
+          "name": "豚肉と茄子の黒酢炒め",
+          "category": "main",
+          "freezable": true
+        },
+        {
+          "name": "鶏肉と長芋の南蛮揚げ",
+          "category": "main",
+          "freezable": false
+        },
+        {
+          "name": "マカロニえびグラタン",
+          "category": "main",
+          "freezable": true,
+          "plan": "5食"
+        },
+        {
+          "name": "家常豆腐",
+          "category": "main",
+          "freezable": true,
+          "plan": "5食"
+        },
+        {
+          "name": "イカとポテトの葱塩バター焼き",
+          "category": "side",
+          "freezable": false
+        },
+        {
+          "name": "ひじきと切り干し大根のサラダ",
+          "category": "side",
+          "freezable": true
+        },
+        {
+          "name": "高野豆腐の含め煮",
+          "category": "side",
+          "freezable": false
+        },
+        {
+          "name": "花野菜とチキンのコブサラダ",
+          "category": "side",
+          "freezable": true
+        },
+        {
+          "name": "キャベツとソーセージのカレー炒め",
+          "category": "side",
+          "freezable": true
+        },
+        {
+          "name": "大根とにんじんの旨塩きんぴら",
+          "category": "side",
+          "freezable": false,
+          "plan": "5食"
+        }
+      ]
+    },
     {
       "id": "20261228",
       "label": "12/28〜1/3",
@@ -386,201 +646,6 @@
         },
         {
           "name": "きのことベーコンのニンニク醤油炒め",
-          "category": "side",
-          "freezable": true,
-          "plan": "5食"
-        }
-      ]
-    },
-    {
-      "id": "20261116",
-      "label": "11/16〜11/22",
-      "recommend": "ディアボラ風チキンステーキ",
-      "dishes": [
-        {
-          "name": "ディアボラ風チキンステーキ",
-          "category": "main",
-          "freezable": true
-        },
-        {
-          "name": "豚と茄子の含めみぞれ煮",
-          "category": "main",
-          "freezable": true
-        },
-        {
-          "name": "鶏と野菜の黒酢餡",
-          "category": "main",
-          "freezable": true
-        },
-        {
-          "name": "豚肉団子の照り煮",
-          "category": "main",
-          "freezable": true,
-          "plan": "5食"
-        },
-        {
-          "name": "豚肉とレンコンのイタリア風煮込み",
-          "category": "main",
-          "freezable": true,
-          "plan": "5食"
-        },
-        {
-          "name": "つみれとカブのぽかぽか煮",
-          "category": "side",
-          "freezable": true
-        },
-        {
-          "name": "湯葉と食べるオクラと菜の花のお浸し",
-          "category": "side",
-          "freezable": false
-        },
-        {
-          "name": "鶏そぼろ大根山椒添え",
-          "category": "side",
-          "freezable": true
-        },
-        {
-          "name": "ひき肉と豆腐のにら炒め",
-          "category": "side",
-          "freezable": false
-        },
-        {
-          "name": "小松菜とごぼうの胡麻和え",
-          "category": "side",
-          "freezable": false
-        },
-        {
-          "name": "さつま揚げと糸こんにゃくの甘辛炒め",
-          "category": "side",
-          "freezable": false,
-          "plan": "5食"
-        }
-      ]
-    },
-    {
-      "id": "20261109",
-      "label": "11/9〜11/15",
-      "recommend": "サバの胡麻照り焼き",
-      "dishes": [
-        {
-          "name": "サバの胡麻照り焼き",
-          "category": "main",
-          "freezable": true
-        },
-        {
-          "name": "7種の野菜が入ったドライカレー",
-          "category": "main",
-          "freezable": true
-        },
-        {
-          "name": "チキンカツのトマトチーズソース",
-          "category": "main",
-          "freezable": true
-        },
-        {
-          "name": "お好みバーグごろごろ卵のせ",
-          "category": "main",
-          "freezable": true,
-          "plan": "5食"
-        },
-        {
-          "name": "豚肉とイカのXO醤炒め",
-          "category": "main",
-          "freezable": true,
-          "plan": "5食"
-        },
-        {
-          "name": "ごま香る白和え",
-          "category": "side",
-          "freezable": true
-        },
-        {
-          "name": "しょうが香るホットなサラダ",
-          "category": "side",
-          "freezable": false
-        },
-        {
-          "name": "かぼちゃのそぼろあんかけ",
-          "category": "side",
-          "freezable": true
-        },
-        {
-          "name": "ふーイリチー",
-          "category": "side",
-          "freezable": true
-        },
-        {
-          "name": "蒸し鶏とオクラの和風ナムル",
-          "category": "side",
-          "freezable": true
-        },
-        {
-          "name": "大根とにんじんの旨塩きんぴら",
-          "category": "side",
-          "freezable": false,
-          "plan": "5食"
-        }
-      ]
-    },
-    {
-      "id": "20261102",
-      "label": "11/2〜11/8",
-      "recommend": "銀鮭の西京焼き",
-      "dishes": [
-        {
-          "name": "銀鮭の西京焼き",
-          "category": "main",
-          "freezable": true
-        },
-        {
-          "name": "野菜たっぷり豚のプルコギ",
-          "category": "main",
-          "freezable": true
-        },
-        {
-          "name": "塩まーぼー",
-          "category": "main",
-          "freezable": false
-        },
-        {
-          "name": "さわらの甘辛衣揚げ",
-          "category": "main",
-          "freezable": true,
-          "plan": "5食"
-        },
-        {
-          "name": "7品目の野菜塩麹いため",
-          "category": "main",
-          "freezable": true,
-          "plan": "5食"
-        },
-        {
-          "name": "クリームソースのかぼちゃニョッキ",
-          "category": "side",
-          "freezable": false
-        },
-        {
-          "name": "大根とがんものふくめ煮",
-          "category": "side",
-          "freezable": true
-        },
-        {
-          "name": "ごろっと牛蒡のゴマ胡桃和え",
-          "category": "side",
-          "freezable": false
-        },
-        {
-          "name": "ほっこり牛肉じゃが",
-          "category": "side",
-          "freezable": false
-        },
-        {
-          "name": "花野菜とチキンのコブサラダ",
-          "category": "side",
-          "freezable": true
-        },
-        {
-          "name": "切干大根の韓国風サラダ",
           "category": "side",
           "freezable": true,
           "plan": "5食"
